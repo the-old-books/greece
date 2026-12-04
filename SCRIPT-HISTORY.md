@@ -1,0 +1,11 @@
+# The Letters of Greece
+
+The first row uses the five independent vowel signs of Linear B. The earliest surviving written Greek uses this Bronze Age script. The later alphabet instead took its model from West Semitic writing. [Cambridge Mycenaean Epigraphy Group](https://www.classics.cam.ac.uk/research/projects/mycep) · [Ashmolean Museum, Linear B tablets](https://sirarthurevans.ashmus.ox.ac.uk/collection/linearb/) · [The Met, Alphabet Origins](https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet)
+
+The paired rows show Phoenician ʾālep, hē, yōd and ʿayin beside Greek Α, Ε, Ι and Ο. The final line sets the beginning of the *Iliad* in uppercase Greek. The Linear B and Phoenician rows use embedded glyphs from the corresponding Noto Sans fonts, released under the SIL Open Font License. [Unicode, Europe I](https://www.unicode.org/versions/Unicode12.1.0/ch08.pdf) · [Noto fonts](https://github.com/notofonts/noto-fonts)
+
+## Homer’s accents
+
+The second-century Bankes papyrus preserves part of *Iliad* 24. It has selective marks above the lines. The tenth-century Venetus A shows the more regular accentuation and breathings of a medieval manuscript. Attributing the invention of the whole system to Aristophanes of Byzantium goes beyond the surviving evidence. [British Library, Papyrus 114](https://searcharchives.bl.uk/catalog/040-002104494) · [Koenig, Homeric Accentuation](https://chs.harvard.edu/wp-content/uploads/2020/07/koenig_accentuation.pdf) · [Homer Multitext, Venetus A opening](https://www.homermultitext.org/staging/va-facsimile/msA.12r/) · [Probert and Roussou, The Invention of the Greek Prosodic Signs](https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/invention-of-the-greek-prosodic-signs/1FE24D579E011A12918F39B5470D464A)
+
+The continuous-letter examples are modern settings of the opening phrases, with the accents omitted for comparison. GFS Ambrosia is George Matthiopoulos’s modern design after early majuscule bookhands. The bundled 26 KB OpenType file is from the Greek Font Society distribution, with its SIL Open Font License next to it. [Greek Font Society, Majuscule typefaces](https://www.greekfontsociety-gfs.gr/typefaces/majuscule) · [Original font archive](https://www.greekfontsociety-gfs.gr/_assets/fonts/GFS_Ambrosia.zip)

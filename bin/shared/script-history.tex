@@ -1,0 +1,36 @@
+\providecommand{\OldBooksScriptPath}{../bin/shared/}
+\input{\OldBooksScriptPath script-history-layout.tex}
+\InputIfFileExists{frontmatter.tex}{}{}
+\newfontfamily\OldBooksHomerDisplay[Renderer=HarfBuzz,Path=../bin/fonts/]{GFSAmbrosia.otf}
+\newcommand{\OldBooksHomerAccents}{%
+  \OldBooksPlate[old-books-homer-accents]{How Homer Got His Accents}%
+    {The poems were sung and recited before the marks above their words became a regular part of writing. The second-century Bankes Homer marks selected words. By the tenth-century Venetus A, accents and breathings are much more regular.}%
+    {\OldBooksScriptLabel{Majuscule bookhand}
+     \vspace{8pt}%
+     {\OldBooksHomerDisplay\fontsize{30}{35}\selectfont
+      \adjustbox{max width=\linewidth}{\HomerMajusculeOpening}\par}%
+     \vspace{23pt}%
+     {\color{OldBooksPlateRule}\rule{\textwidth}{.35pt}}\par
+     \vspace{18pt}%
+     \OldBooksScriptLabel{Polytonic Greek}
+     \vspace{8pt}%
+     {\fontsize{28}{34}\selectfont\HomerPolytonicOpening\par}%
+     \vspace{25pt}%
+     \OldBooksScriptLine{Pitch marks}{Acute, grave, circumflex}%
+       {ά\quad ὰ\quad ᾶ}}%
+    {\HomerOpeningReference. The upper line is a modern bookhand specimen with continuous letters. The lower line uses the accents, breathings, and word spacing of a reading edition.}%
+}
+\newcommand{\OldBooksScriptHistory}{%
+  \OldBooksPlate{The Letters of Greece}%
+    {The earliest surviving Greek was written in syllables. Centuries later, Greek speakers reshaped a Phoenician alphabet and gave several consonant signs new work as vowels.}%
+    {\OldBooksScriptLine{Linear B}{Palace records, Bronze Age}%
+       {\OldBooksScriptVector{linear-b}}%
+     \OldBooksScriptLine{Phoenician}{Four consonant signs}%
+       {\OldBooksScriptVector{phoenician-vowels}}%
+     \OldBooksScriptLine{Greek}{The same four positions as vowels}%
+       {Α\quad Ε\quad Ι\quad Ο}%
+     \OldBooksScriptLine{Homer}{The opening words of the \textit{Iliad}}%
+       {{\fontsize{22}{25}\selectfont ΜΗΝΙΝ ΑΕΙΔΕ ΘΕΑ}}}%
+    {Linear B uses separate signs for \textit{a, e, i, o, u}. The alphabet that appears centuries later has a different ancestry. The Homeric opening here is set in modern Greek type.}%
+  \ifdefined\HomerMajusculeOpening\OldBooksHomerAccents\fi
+}
