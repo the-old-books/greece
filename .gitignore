@@ -1,0 +1,15 @@
+/build/
+/.cache/
+/.logos-cache.lock
+__pycache__/
+/greece-*/build/
+/greece-*/master*.pdf
+/greece-*/.logos.lock
+/greece-*/build-report.json.gz
+/greece-*/cover*.pdf
+/greece-*/pdf/*-volume-*.pdf
+/greece-*/ebook/*.epub
+/greece-*/pub/**/*.pdf
+/greece-*/pub/**/*-report.json*
+/greece-*/pub/**/*-manifest.json*
+/.archive/
